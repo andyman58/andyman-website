@@ -434,6 +434,61 @@
             background: transparent;
             color: var(--white);
         }
+        .about-contact-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            align-items: stretch;
+        }
+
+        @media (min-width: 850px) {
+            .about-contact-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about-info,
+        .get-in-touch,
+        .fifth-room-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            padding: clamp(1.5rem, 4vw, 2.5rem);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .fifth-room-card {
+            background: var(--white);
+            border-top: 4px solid #14331f;
+        }
+
+        .fifth-room-card h2 {
+            color: #14331f;
+        }
+
+        .fifth-room-logo {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+            margin-bottom: 1rem;
+        }
+
+        .fifth-room-card .cta-button,
+        .get-in-touch .cta-button {
+            margin-top: auto;
+        }
+
+        .fifth-room-card .cta-button {
+            background: #14331f;
+            color: #ffffff;
+            border-color: #14331f;
+        }
+
+        .fifth-room-card .cta-button:hover {
+            background: transparent;
+            color: #14331f;
+        }
 
         footer {
             padding-block: 1.5rem 2rem;
@@ -556,6 +611,62 @@
                 transition-duration: 0.01ms !important;
             }
         }
+                .about-contact-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            align-items: stretch;
+        }
+
+        @media (min-width: 850px) {
+            .about-contact-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about-info,
+        .get-in-touch,
+        .fifth-room-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            padding: clamp(1.5rem, 4vw, 2.5rem);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .fifth-room-card {
+            background: var(--white);
+            border-top: 4px solid #14331f;
+        }
+
+        .fifth-room-card h2 {
+            color: #14331f;
+        }
+
+        .fifth-room-logo {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+            margin-bottom: 1rem;
+        }
+
+        .fifth-room-card .cta-button,
+        .get-in-touch .cta-button {
+            margin-top: auto;
+        }
+
+        .fifth-room-card .cta-button {
+            background: #14331f;
+            color: #ffffff;
+            border-color: #14331f;
+        }
+
+        .fifth-room-card .cta-button:hover {
+            background: transparent;
+            color: #14331f;
+        }
+
     </style>
 </head>
 <body>
@@ -637,6 +748,15 @@
                 <p><a href="mailto:andyman4u@outlook.com" target="_top">Email Andyman</a></p>
                 <a class='cta-button' href='/contact'>Request a Free Quote</a>
             </section>
+                        <section class="fifth-room-card" aria-labelledby="fifth-room-heading">
+                <a href="https://5th-room.pages.dev" target="_blank" rel="noopener noreferrer">
+                    <img src="https://5th-room.pages.dev/logo.png" alt="5th Room Garden Design Studio" class="fifth-room-logo">
+                </a>
+                <h2 id="fifth-room-heading">5th Room</h2>
+                <p>Try our free AI Garden Design Studio. Upload a photo of your garden or patio to preview instant landscaping ideas right in your browser.</p>
+                <a class="cta-button" href="https://5th-room.pages.dev" target="_blank" rel="noopener noreferrer">Try 5th Room Free</a>
+            </section>
+
         </div>
     </main>
 
